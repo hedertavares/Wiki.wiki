@@ -7,7 +7,7 @@ Na instalação passei por muitos problemas de falta de dependências e foi um p
 
 ## Vamos ao passo-a-passo:
 
-apt-get update
+apt-get update && apt upgrade $$ apt dist-upgrade
 
 wget -O - https://files.freeswitch.org/repo/deb/freeswitch-1.8/fsstretch-archive-keyring.asc | apt-key add - \
 echo "deb http://files.freeswitch.org/repo/deb/freeswitch-1.8/ stretch main" > /etc/apt/sources.list.d/freeswitch.list \
